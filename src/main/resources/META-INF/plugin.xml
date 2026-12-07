@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<idea-plugin>
+  <id>dev.nebruma.theme</id>
+  <name>Nebruma Theme</name>
+  <version>0.1.0</version>
+  <vendor url="https://nebruma.com">Nebruma</vendor>
+  <description><![CDATA[
+    <p>A dark, vibrant space colour scheme. One palette, every editor and terminal.</p>
+    <p>Includes <strong>Nebruma Dark</strong> and <strong>Nebruma Light</strong> UI themes and editor colour schemes.</p>
+  ]]></description>
+  <depends>com.intellij.modules.platform</depends>
+  <extensions defaultExtensionNs="com.intellij">
+    <themeProvider id="nebruma-dark" path="/themes/nebruma-dark.theme.json"/>
+    <themeProvider id="nebruma-light" path="/themes/nebruma-light.theme.json"/>
+  </extensions>
+</idea-plugin>
