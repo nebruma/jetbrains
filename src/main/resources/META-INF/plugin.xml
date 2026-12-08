@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <idea-plugin>
-  <id>dev.nebruma.theme</id>
+  <id>com.nebruma.theme</id>
   <name>Nebruma Theme</name>
   <version>0.1.0</version>
   <vendor url="https://nebruma.com">Nebruma</vendor>

@@ -33,7 +33,7 @@ function buildPluginXml() {
 
   return `<?xml version="1.0" encoding="UTF-8"?>
 <idea-plugin>
-  <id>dev.${theme.id}.theme</id>
+  <id>com.${theme.id}.theme</id>
   <name>${xmlEscape(theme.name)} Theme</name>
   <version>${xmlEscape(version)}</version>
   <vendor url="https://${theme.id}.com">${xmlEscape(theme.name)}</vendor>
