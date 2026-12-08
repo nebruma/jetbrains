@@ -4,7 +4,7 @@
 
 # Nebruma for JetBrains IDEs
 
-A dark, vibrant space colour scheme for IntelliJ IDEA, WebStorm, PyCharm, GoLand, RustRover, Rider and Android Studio, generated from [`@nebruma/palette`](../palette). Includes full UI themes (`.theme.json`) and editor colour schemes (`.xml` / `.icls`).
+A dark, vibrant space colour scheme for IntelliJ IDEA, WebStorm, PyCharm, GoLand, RustRover, Rider and Android Studio, generated from [`@nebruma/palette`](https://github.com/nebruma/palette). Includes full UI themes (`.theme.json`) and editor colour schemes (`.xml` / `.icls`).
 
 | Flavour | Appearance | Editor scheme | UI theme |
 | --- | --- | --- | --- |
