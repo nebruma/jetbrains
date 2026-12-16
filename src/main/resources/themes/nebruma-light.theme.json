@@ -9,30 +9,30 @@
     "base": "#f5f3fa",
     "surface0": "#ebe8f3",
     "surface1": "#dfdbea",
-    "surface2": "#cfcadf",
-    "overlay0": "#9f99b4",
-    "overlay1": "#8a84a0",
-    "comment": "#625c7d",
-    "subtext": "#4a4560",
-    "text": "#26213a",
+    "surface2": "#c5c0d5",
+    "overlay0": "#908aa4",
+    "overlay1": "#7a7490",
+    "comment": "#5e5879",
+    "subtext": "#3d3853",
+    "text": "#1e1831",
     "bright": "#120f1d",
     "sel": "#d9dcf2",
-    "accent": "#8a2fc2",
-    "accentHover": "#792bab",
-    "accentTint": "#e2d0f0",
-    "error": "#c81a48",
-    "errorTint": "#eed0de",
-    "warn": "#935c00",
-    "warnTint": "#e5dbd2",
-    "info": "#0b67a6",
-    "infoTint": "#d0dded",
-    "ok": "#06784f",
-    "added": "#06784f",
-    "changed": "#776300",
-    "removed": "#c81a48",
-    "link": "#0b67a6",
-    "search": "#935c00",
-    "searchTint": "#dac9b4"
+    "accent": "#8716c3",
+    "accentHover": "#7715ac",
+    "accentTint": "#e1cbf0",
+    "error": "#ba033f",
+    "errorTint": "#eccddc",
+    "warn": "#8b5704",
+    "warnTint": "#e4dad3",
+    "info": "#02609e",
+    "infoTint": "#cedbeb",
+    "ok": "#03714a",
+    "added": "#03714a",
+    "changed": "#756101",
+    "removed": "#ba033f",
+    "link": "#02609e",
+    "search": "#8b5704",
+    "searchTint": "#d7c7b5"
   },
   "ui": {
     "*": {
@@ -129,12 +129,12 @@
       "borderColor": "surface0"
     },
     "FileColor": {
-      "Yellow": "#e9e1dc",
-      "Green": "#d8e4e5",
-      "Blue": "#dde0f5",
-      "Violet": "#e8dbf3",
-      "Orange": "#ecdfdd",
-      "Rose": "#f0d9e5"
+      "Yellow": "#e8e0dc",
+      "Green": "#d8e3e5",
+      "Blue": "#dadff5",
+      "Violet": "#e8d8f3",
+      "Orange": "#ecdedc",
+      "Rose": "#eed6e4"
     },
     "Link": {
       "activeForeground": "link",
@@ -223,21 +223,21 @@
     },
     "ScrollBar": {
       "Mac": {
-        "thumbColor": "#9f99b466",
-        "thumbBorderColor": "#9f99b466",
-        "hoverThumbColor": "#8a84a0a6",
-        "hoverThumbBorderColor": "#8a84a0a6",
+        "thumbColor": "#908aa466",
+        "thumbBorderColor": "#908aa466",
+        "hoverThumbColor": "#7a7490a6",
+        "hoverThumbBorderColor": "#7a7490a6",
         "Transparent": {
-          "thumbColor": "#9f99b459",
-          "thumbBorderColor": "#9f99b459",
-          "hoverThumbColor": "#8a84a099",
-          "hoverThumbBorderColor": "#8a84a099"
+          "thumbColor": "#908aa459",
+          "thumbBorderColor": "#908aa459",
+          "hoverThumbColor": "#7a749099",
+          "hoverThumbBorderColor": "#7a749099"
         }
       },
-      "thumbColor": "#9f99b466",
-      "thumbBorderColor": "#9f99b466",
-      "hoverThumbColor": "#8a84a0a6",
-      "hoverThumbBorderColor": "#8a84a0a6",
+      "thumbColor": "#908aa466",
+      "thumbBorderColor": "#908aa466",
+      "hoverThumbColor": "#7a7490a6",
+      "hoverThumbBorderColor": "#7a7490a6",
       "trackColor": "mantle"
     },
     "SearchEverywhere": {
@@ -372,33 +372,33 @@
       }
     },
     "Window": {
-      "border": "1,1,1,1,cfcadf"
+      "border": "1,1,1,1,c5c0d5"
     }
   },
   "icons": {
     "ColorPalette": {
-      "Actions.Grey": "#4a4560",
-      "Actions.GreyInline": "#625c7d",
-      "Actions.Red": "#c81a48",
-      "Actions.Yellow": "#935c00",
-      "Actions.Green": "#06784f",
-      "Actions.Blue": "#2f58d0",
-      "Objects.Grey": "#625c7d",
-      "Objects.RedStatus": "#c81a48",
-      "Objects.Red": "#c81a48",
-      "Objects.Pink": "#b82a72",
-      "Objects.Yellow": "#935c00",
-      "Objects.YellowDark": "#776300",
-      "Objects.Green": "#06784f",
-      "Objects.Blue": "#0b67a6",
-      "Objects.Purple": "#8a2fc2",
+      "Actions.Grey": "#3d3853",
+      "Actions.GreyInline": "#5e5879",
+      "Actions.Red": "#ba033f",
+      "Actions.Yellow": "#8b5704",
+      "Actions.Green": "#03714a",
+      "Actions.Blue": "#1249d3",
+      "Objects.Grey": "#5e5879",
+      "Objects.RedStatus": "#ba033f",
+      "Objects.Red": "#ba033f",
+      "Objects.Pink": "#b4036b",
+      "Objects.Yellow": "#8b5704",
+      "Objects.YellowDark": "#756101",
+      "Objects.Green": "#03714a",
+      "Objects.Blue": "#02609e",
+      "Objects.Purple": "#8716c3",
       "Objects.BlackText": "#e4e1ec",
       "Checkbox.Background.Default": "#ebe8f3",
-      "Checkbox.Border.Default": "#cfcadf",
+      "Checkbox.Border.Default": "#c5c0d5",
       "Checkbox.Foreground.Selected": "#e4e1ec",
-      "Checkbox.Background.Selected": "#8a2fc2",
-      "Checkbox.Border.Selected": "#8a2fc2",
-      "Checkbox.Focus.Wide": "#8a2fc2"
+      "Checkbox.Background.Selected": "#8716c3",
+      "Checkbox.Border.Selected": "#8716c3",
+      "Checkbox.Focus.Wide": "#8716c3"
     }
   }
 }

@@ -2,7 +2,7 @@
 <idea-plugin>
   <id>com.nebruma.theme</id>
   <name>Nebruma Theme</name>
-  <version>0.1.0</version>
+  <version>0.1.2</version>
   <vendor url="https://nebruma.com">Nebruma</vendor>
   <description><![CDATA[
     <p>A dark, vibrant space colour scheme. One palette, every editor and terminal.</p>
